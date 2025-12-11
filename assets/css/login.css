@@ -1,0 +1,73 @@
+.login-reg {
+    padding: 50px 0;
+}
+
+.login {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #f1f1f1;
+    height: 660px !important;
+}
+
+.form-control {
+    border-radius: 25px !important;
+}
+
+.login-h {
+    border: 1px solid #f1f1f1;
+    padding: 25px;
+    margin: 0 !important;
+}
+
+.both-login .form-control:focus {
+    border-color: var(--mainColor) !important;
+    box-shadow: 0 0 0 2px var(--mainColor) !important;
+
+}
+
+.both-login .form-check {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.both-login .left-check {
+    margin-top: 21%;
+}
+
+.both-login .form-check a {
+    color: black;
+    text-decoration: none;
+}
+
+.both-login .form-check a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+.both-login button {
+    background-color: black !important;
+    color: #fff;
+}
+
+.both-login button:hover {
+    background-color: var(--mainColor) !important;
+}
+
+.left:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08),
+                0 -4px 10px rgba(0, 0, 0, 0.08),
+                4px 0 10px rgba(0, 0, 0, 0.08),
+                -4px 0 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+
+
+.right:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08),
+                0 -4px 10px rgba(0, 0, 0, 0.08),
+                4px 0 10px rgba(0, 0, 0, 0.08),
+                -4px 0 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}

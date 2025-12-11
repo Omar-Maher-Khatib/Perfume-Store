@@ -1,0 +1,52 @@
+
+CREATE TABLE User (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    username VARCHAR(50) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
+
+
+CREATE TABLE Perfume (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    price DOUBLE NOT NULL,
+    description TEXT NOT NULL
+);
+
+
+CREATE TABLE Cart (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    userId INT(11) NOT NULL,
+    perfumeId INT(11) NOT NULL,
+    FOREIGN KEY (userId) REFERENCES User(id),
+    FOREIGN KEY (perfumeId) REFERENCES Perfume(id)
+);
+
+
+CREATE TABLE `Order` (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    userId INT(11) NOT NULL,
+    orderDate DATE NOT NULL,
+    status VARCHAR(50) NOT NULL,
+    FOREIGN KEY (userId) REFERENCES User(id)
+);
+
+
+CREATE TABLE Contact (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    userId INT(11) NOT NULL,
+    message TEXT NOT NULL,
+    FOREIGN KEY (userId) REFERENCES User(id)
+);
+
+
+CREATE TABLE OrderPerfume (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    orderId INT(11) NOT NULL,
+    perfumeId INT(11) NOT NULL,
+    quantity INT(11) NOT NULL,
+    FOREIGN KEY (orderId) REFERENCES `Order`(id),
+    FOREIGN KEY (perfumeId) REFERENCES Perfume(id)
+);

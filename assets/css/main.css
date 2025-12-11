@@ -1,0 +1,1155 @@
+/* Main */
+
+/*Intro Section*/
+
+/*left*/
+
+.intro .left {
+    width: 66%;
+}
+
+.intro .right {
+    width: 33%;
+}
+
+
+@media screen and (min-width: 300px) and (max-width: 454px) {
+    .intro .left {
+        width: 100%;
+        height: auto;
+    }
+
+    .intro .mySwiper {
+        width: 100%;
+        height: 400px;
+    }
+
+    .intro .swiper-slide {
+        padding: 0 20px;
+    }
+
+    .intro .content-wrapper {
+        left: 5%;
+        top: 15%;
+        max-width: 300px;
+    }
+
+    .intro .content-wrapper h5 {
+        font-size: 15px !important;
+    }
+
+    .intro .content-wrapper h3 {
+        font-size: 27px !important;
+    }
+
+
+    .intro .right {
+        display: flex;
+        gap: 23px;
+        width: 79%;
+        margin-top: 28px;
+        flex-direction: column;
+    }
+
+    .intro .right .right-up {
+        height: 250px !important;
+
+    }
+
+    .intro .right .right-down {
+        height: 250px !important;
+
+    }
+
+    .intro .right .right-up h3,
+    .right-down h3 {
+        font-size: 20px !important;
+    }
+
+    .intro .right .right-up p,
+    .right-down p {
+        font-size: 15px !important;
+    }
+
+    .intro .right .right-down .sp-price {
+        font-size: 15px;
+    }
+}
+
+@media screen and (min-width: 455px) and (max-width: 499px) {
+    .intro .left {
+        width: 100%;
+        height: auto;
+    }
+
+    .intro .mySwiper {
+        width: 116%;
+        height: 561px;
+    }
+
+    .intro .swiper-slide {
+        padding: 0 20px;
+    }
+
+    .intro .content-wrapper {
+        left: 5%;
+        top: 15%;
+        max-width: 300px;
+    }
+
+    .intro .content-wrapper h5 {
+        font-size: 15px !important;
+    }
+
+    .intro .content-wrapper h3 {
+        font-size: 27px !important;
+    }
+
+
+    .intro .right {
+        display: flex;
+        gap: 23px;
+        width: 56%;
+        margin-top: 28px;
+        flex-direction: column;
+    }
+
+    .intro .right .right-up {
+        height: 250px !important;
+        flex: 1;
+    }
+
+    .intro .right .right-down {
+        height: 250px !important;
+        flex: 1;
+    }
+
+    .intro .right .right-up h3,
+    .right-down h3 {
+        font-size: 20px !important;
+    }
+
+    .intro .right .right-up p,
+    .right-down p {
+        font-size: 15px !important;
+    }
+
+    .intro .right .right-down .sp-price {
+        font-size: 15px;
+    }
+}
+
+
+@media screen and (min-width: 500px) and (max-width: 766px) {
+    .intro .left {
+        width: 100%;
+        height: auto;
+    }
+
+    .intro .mySwiper {
+        width: 128%;
+        height: 570px;
+    }
+
+    .intro .swiper-slide {
+        padding: 0 20px;
+    }
+
+    .intro .content-wrapper {
+        left: 5%;
+        top: 15%;
+        max-width: 300px;
+    }
+
+    .intro .content-wrapper h5 {
+        font-size: 20px !important;
+    }
+
+
+    .intro .right {
+        display: flex;
+        gap: 23px;
+        width: 100%;
+        margin-top: 28px;
+    }
+
+    .intro .right .right-up {
+        height: 250px !important;
+        flex: 1;
+    }
+
+    .intro .right .right-down {
+        height: 250px !important;
+        flex: 1;
+    }
+
+    .intro .right .right-up h3,
+    .right-down h3 {
+        font-size: 20px !important;
+    }
+
+    .intro .right .right-up p,
+    .right-down p {
+        font-size: 15px !important;
+    }
+
+    .intro .right .right-down .sp-price {
+        font-size: 15px;
+    }
+}
+
+
+
+@media screen and (min-width: 767px) and (max-width: 990px) {
+    .intro .left {
+        width: 100%;
+    }
+
+    .intro .right {
+        display: flex;
+        gap: 23px;
+
+        width: 100%;
+        margin-top: 28px;
+    }
+
+}
+
+@media screen and (min-width: 991px) and (max-width: 1399px) {
+
+
+    .intro {
+        display: flex;
+        margin-left: 236px !important;
+    }
+
+    .intro .left {
+        width: 99%;
+
+    }
+
+    .intro .right {
+        display: flex;
+        gap: 114px;
+        width: 102%;
+        margin-top: 28px;
+    }
+}
+
+
+.mySwiper {
+    width: 100%;
+    height: 620px;
+}
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 50px;
+    color: #fff;
+}
+
+.slide-1 {
+    background-image: url('./../img/Web-Proj-Imgs/Home01/Inro-Section/slider-thumb4.jpg');
+}
+
+.slide-2 {
+    background-image: url('./../img/Web-Proj-Imgs/Home01/Inro-Section/slider-thumb5.jpg');
+}
+
+.slide-3 {
+    background-image: url('./../img/Web-Proj-Imgs/Home01/Inro-Section/slider-thumb6.jpg');
+}
+
+.intro .content-wrapper {
+    position: absolute;
+    left: 10%;
+    top: 25%;
+    z-index: 10;
+    max-width: 500px;
+}
+
+.intro .content-wrapper h5 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: var(--mainColor);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.intro .content-wrapper h3 {
+    width: 75%;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.intro .content-wrapper p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #000;
+    font-weight: bold;
+}
+
+.intro .content-wrapper button {
+    border: transparent !important;
+}
+
+
+
+.intro .content-wrapper .sp-price {
+    color: var(--mainColor);
+    font-weight: bold;
+}
+
+.intro .content-wrapper h5,
+.intro .content-wrapper h3,
+.intro .content-wrapper p,
+.intro .content-wrapper button {
+    opacity: 0;
+    /* Start hidden */
+    animation-timing-function: cubic-bezier(0.25, 1.3, 0.5, 1);
+    /* Pounce effect */
+    animation-fill-mode: forwards;
+    /* Retain the end state */
+}
+
+
+.intro .content-wrapper h5 {
+    animation: h5Bounce 1s forwards;
+    animation-delay: 0.2s;
+}
+
+
+.intro .content-wrapper h3 {
+    animation: h3Bounce 1s forwards;
+    animation-delay: 0.4s;
+}
+
+
+.intro .content-wrapper p {
+    animation: pBounce 1s forwards;
+    animation-delay: 0.6s;
+}
+
+
+.intro .content-wrapper button {
+    animation: buttonBounce 1s forwards;
+    animation-delay: 0.8s;
+}
+
+
+@keyframes h5Bounce {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes h3Bounce {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateX(-10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes pBounce {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateX(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes buttonBounce {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(-10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*Shop-btn*/
+.shop-btn .shop-now {
+    display: inline-block;
+    font-size: 1rem;
+    background: transparent;
+    color: #000;
+    font-weight: bold;
+}
+
+.shop-btn button {
+    color: #000;
+    font-family: inherit;
+    cursor: pointer;
+    position: relative;
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: color;
+}
+
+.shop-btn button:focus,
+.shop-btn button:hover {
+    color: #fff;
+}
+
+.shop-btn button:focus:after,
+.shop-btn button:hover:after {
+    width: 50%;
+    left: 0%;
+}
+
+.shop-btn button:after {
+    content: "";
+    pointer-events: none;
+    bottom: 25px;
+    left: 50%;
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: var(--mainColor);
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: width, left;
+}
+
+.shop-now:focus,
+.shop-now:hover {
+    color: var(--mainColor);
+}
+
+.shop-now:focus:after,
+.shop-now:hover:after {
+    width: 50%;
+    right: 0%;
+}
+
+.shop-now:after {
+    content: "";
+    pointer-events: none;
+    bottom: -5px;
+    left: 50%;
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: var(--mainColor);
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: width, right;
+}
+
+/*Intro Right*/
+
+
+
+.intro .right .right-up {
+    height: 300px;
+    background-image: url('./../img/Web-Proj-Imgs/Home01/Inro-Section/banner-home-5.jpg');
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 20px;
+}
+
+.intro .right .right-down {
+    height: 300px;
+    background-image: url('./../img/Web-Proj-Imgs/Home01/Inro-Section/banner-home-6.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.intro .right .right-up,
+.right-down {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 33px;
+}
+
+.intro .right .right-up h3,
+.right-down h3 {
+    width: 50%;
+}
+
+.intro .right .right-up p,
+.right-down p {
+    color: gray;
+    width: 50%;
+}
+
+.intro .right .right-down .sp-price {
+    color: var(--mainColor);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/*Intro Media Query*/
+
+
+/*Deal section*/
+.deal .deal-header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.deal .deal-head {
+    color: black;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: var(--mainColor) !important;
+}
+
+.card {
+    border-radius: 0 !important;
+}
+
+.new-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #c8a165;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.deals .icons {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.deals .icons i {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.deals .icons i:hover {
+    background-color: var(--mainColor);
+}
+
+.deals .card:hover .icons {
+    opacity: 1;
+}
+
+.deals .card:hover {
+    border: 1px solid var(--mainColor) !important;
+    border-radius: 0 !important;
+}
+
+.deals .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.deals .time {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.deals .time .time-box {
+    background-color: #efefef;
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.deals .time p {
+    margin-bottom: 0 !important;
+}
+
+.deals .time span {
+    display: flex;
+    justify-content: center;
+    color: #9ea09e;
+    font-size: 13px;
+}
+
+.deals .card-head {
+    display: flex;
+    margin-top: 15px;
+    margin-bottom: 0 !important;
+    font-size: 20px;
+    color: var(--mainColor);
+}
+
+.deals .rating {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    justify-content: center;
+}
+
+.deals .rating input[type="radio"] {
+    display: none;
+    opacity: 0;
+}
+
+.deals .rating label {
+    font-weight: bold;
+    color: lightgrey;
+    font-size: 1.5rem;
+}
+
+.deals .rating input:checked~label,
+.deals .rating input:hover~label {
+    color: #ffd43b;
+}
+
+.deals .price .delete {
+    text-decoration: line-through;
+    color: #9ea09e;
+}
+
+
+
+
+/*About*/
+
+@media screen and (min-width: 300px) and (max-width: 499px) {
+    .row.about-part {
+        flex-direction: column;
+        align-items: center;
+        /* Optional: centers the items horizontally */
+    }
+
+    .about .about-left,
+    .about .about-right {
+        width: 100% !important;
+        /* Full width when stacked vertically */
+        height: auto !important;
+        /* Adjust height to fit the content */
+    }
+
+    
+}
+@media screen and (min-width: 500px) and (max-width: 991px) {
+    .row.about-part {
+        flex-direction: column;
+        align-items: center;
+        /* Optional: centers the items horizontally */
+    }
+
+    .about .about-left,
+    .about .about-right {
+        width: 100% !important;
+        /* Full width when stacked vertically */
+        height: auto !important;
+        /* Adjust height to fit the content */
+    }
+
+    
+}
+
+.about .about-part {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+.about .about-left {
+    background-image: url('./../img/Web-Proj-Imgs/Home01/About-Section/banner-home-2.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+
+.about .about-left span {
+    color: var(--mainColor);
+    font-size: 15px;
+}
+
+.about .about-left .left-p {
+    color: #9ea09e;
+}
+
+.about .about-right {
+    background-image: url('./../img/Web-Proj-Imgs/Home01/About-Section/banner-home-3.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+
+.about .about-right .right-p {
+    width: 40%;
+    color: #9ea09e;
+}
+
+.about .about-right span {
+    color: var(--mainColor);
+    font-size: 20px;
+}
+
+/* the rest of about-arrive css in the base css file*/
+
+/*Items section*/
+
+.items .item-content .icons {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.items .item-content .icons i {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.items .item-content .icons i:hover {
+    background-color: var(--mainColor);
+}
+
+.items .item-content .card:hover .icons {
+    opacity: 1;
+}
+
+.items .item-content .card:hover {
+    border: 1px solid var(--mainColor) !important;
+    border-radius: 0 !important;
+}
+
+.items .item-content .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.items .item-content .card-head {
+    display: flex;
+    margin-top: 15px;
+    margin-bottom: 0 !important;
+    font-size: 20px;
+    color: var(--mainColor);
+}
+
+.items .item-content .rating {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    justify-content: center;
+}
+
+.items .item-content .rating input[type="radio"] {
+    display: none;
+    opacity: 0;
+}
+
+.items .item-content .rating label {
+    font-weight: bold;
+    color: lightgrey;
+    font-size: 1.5rem;
+}
+
+.items .item-content .rating input:checked~label,
+.items .item-content .rating input:hover~label {
+    color: #ffd43b;
+}
+
+.items .item-content .price .delete {
+    text-decoration: line-through;
+    color: #9ea09e;
+}
+
+
+.items .nav {
+    background-color: white !important;
+}
+
+.items button {
+    color: #fff;
+    background-color: #000;
+    width: 150px;
+    font-weight: bold;
+}
+
+.items .nav-pills .nav-link.active {
+    background-color: var(--mainColor) !important;
+}
+
+.items .nav-link:hover {
+    color: white !important;
+}
+
+/*Advantage section in the base file bc there is a section the about.html is the same*/
+
+
+/*News Section*/
+
+/* Hide the video modal for screens smaller than 524px */
+@media screen and (max-width: 524px) {
+    .video-modal {
+      display: none !important;
+    }
+    .news .img-overlay{
+        display: none !important;
+    }
+  }
+  
+
+.news .news-header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.news .news-head {
+    color: #000;
+}
+
+.news .card {
+    border: 0px !important;
+}
+
+.news .card-body {
+    padding: 0 !important;
+    margin-top: 15px;
+}
+
+.news .card-span {
+    color: gray !important;
+    font-size: 13px !important;
+}
+
+.news .card-title {
+    font-weight: bold !important;
+}
+
+.news .card-title:hover {
+    color: var(--mainColor);
+}
+
+.news .card-text {
+    color: gray;
+}
+
+
+.news button {
+    font-size: 18px;
+    color: #000;
+    font-family: inherit;
+    font-weight: bold !important;
+    ;
+    cursor: pointer;
+    position: relative;
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: color;
+}
+
+.news .read-btn:focus,
+.news .read-btn:hover {
+    color: #000;
+}
+
+.news .read-btn:focus:after,
+.news .read-btn:hover:after {
+    width: 100%;
+    left: 0%;
+}
+
+.news .read-btn:after {
+    content: "";
+    pointer-events: none;
+    bottom: -2px;
+    left: 50%;
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #000;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: width, left;
+}
+
+.img-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+
+.card-img-top {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+.img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.overlay-link {
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+
+
+.play-icon {
+    font-size: 50px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.play-icon:hover {
+    transform: scale(1.2);
+}
+
+.video-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* Dark overlay */
+    z-index: 9999;
+    /* Ensure it's above Swiper */
+    justify-content: center;
+    align-items: center;
+}
+
+.video-content iframe {
+    width: 600px;
+    height: 350px;
+    border: none;
+}
+
+.video-content {
+    position: relative;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.news .swiper-container {
+    overflow: visible !important;
+}
+
+.news .close-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: var(--mainColor);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/*News Swiper*/
+
+
+/*Instagram Section*/
+.instagram .insta-header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.instagram .insta-head {
+    color: black;
+}
+
+.instagram .insta-icon {
+    font-size: 70px;
+    color: var(--mainColor);
+}
+
+.instagram .insta-img {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.instagram .insta-item {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.instagram .insta-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.instagram .insta-item:hover img {
+    transform: scale(1.05);
+}
+
+.instagram .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Semi-transparent black */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: scale(0);
+    transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+}
+
+.instagram .insta-item:hover .overlay {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.instagram .overlay i {
+    color: white;
+    font-size: 40px;
+}
+
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .instagram .overlay {
+        width: 50px;
+        height: 50px;
+    }
+
+    .instagram .overlay i {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .instagram .overlay {
+        width: 40px;
+        height: 40px;
+    }
+
+    .instagram .overlay i {
+        font-size: 16px;
+    }
+}

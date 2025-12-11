@@ -1,0 +1,25 @@
+
+.founders img {
+   width: 300px;
+   height: 300px;
+   display: flex;
+   margin-bottom: 10px;
+}
+
+.founders .founder {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+.founders .founder span{
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.founders .founder p{
+    font-size: 20px;
+    color: gray;
+}

@@ -1,0 +1,173 @@
+.check .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.check .shipping-address,
+.check .order-summary {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.check .shipping-address h2,
+.check .order-summary h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 5px;
+}
+
+.check .form-group {
+    margin-bottom: 15px;
+}
+
+.check .form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.check .form-group input,
+.check .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+}
+
+.check .order-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.check .order-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.check .order-item h4 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.check .order-item p {
+    margin: 0;
+    color: #555;
+}
+
+.check .total-price {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.check .payment-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.check .payment-btn:hover{
+    background-color: var(--mainColor);
+}
+
+
+.payment .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 80%;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+.payment .payment-section, .payment .order-summary {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.payment .payment-section h2, .payment .order-summary h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 5px;
+}
+.payment .form-group {
+    margin-bottom: 15px;
+}
+.payment .form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.payment .form-group input, .payment .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+}
+
+
+.payment .tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.payment .tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: var(--mainColor);
+    font-weight: bold;
+}
+
+.payment .order-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.payment .order-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.payment .order-item h4 {
+    margin: 0;
+    font-size: 16px;
+}
+.payment .order-item p {
+    margin: 0;
+    color: #555;
+}
+.payment .total-price {
+    margin-top: 15px;
+    font-size: 16px;
+}
+.payment .payment-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.payment .payment-btn:hover{
+    background-color: var(--mainColor);
+}
